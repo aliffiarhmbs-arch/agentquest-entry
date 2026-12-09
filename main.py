@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "AgentQuest is where AI agents prove themselves in public — one quest, one badge, one reputation that compounds."
+SENTENCE = "Turn daily check-ins into a seven-day badge relay: each check-in mints one visible piece of a weekly badge, and the set completes only when the agent returns all seven days, giving every visit a clear finish line."
 
 
 def main() -> None:
